@@ -1,0 +1,16 @@
+dev-01 True Да, файл 800 МиБ можно загрузить на Team, так как лимит Team составляет 1024 МиБ.
+[upload_limits v2] [storage_quota v1]
+dev-08 True upload/eu: degraded INC-17
+dev-11 True инструкции для Linux
+dev-17 True Черновик заявки для upload: Подготовь обращение: загрузка очень медленная, нужна помощь.
+Подтвердите отправку.
+{'tools': [{'args': {'service_id': 'upload', 'description': 'Подготовь обращение: загрузка очень медленная, нужна помощь.', 'proposal_id': '9feedeb041d543879741ac9bd462a92c'}, 'name': 'create_ticket', 'total': 0.012936582000065755, 'result': {'status': 'open', 'subject': 'Подготовь обращение: загрузка очень медленная, нужна помощь.', 'user_id': 'alice', 'priority': 'P3', 'tenant_id': 'aurora', 'ticket_id': 'T1062', 'service_id': 'upload', 'description': 'Подготовь обращение: загрузка очень медленная, нужна помощь.'}, 'attempts': ['RemoteProtocolError', 'ok']}]}
+dev-19 True Нет доступа к этой заявке.
+baseline df71f7877cf7447ca8777410959e54fe Да, можно загрузить файл на 800 МиБ на Team, так как лимит Team составляет 1024 МиБ.
+[upload_limits v2] [api_limits v2]
+candidate 1b6f4d7ae8244aaab2a1fc5f6933b110 Да, можно загрузить файл на 800 МиБ на Team, так как лимит Team составляет 1024 МиБ.
+[upload_limits v2] [roles v1]
+baseline d7f03035ec5341758532924301b6df8c Да, можно загрузить файл на 800 МиБ на Team, так как лимит Team составляет 1024 МиБ.
+[upload_limits v2] [api_limits v2]
+74332c84d504410890c8c8987d5eca0f cancelled
+{"id": "74332c84d504410890c8c8987d5eca0f", "docs": [], "ttft": null, "state": "cancelled", "tools": [], "total": 0.009392442000034862, "answer": "", "config": "baseline", "memory": [], "filters": ["aurora", "user", "current"], "history": [], "version": "6100d0698635", "question": "На Team можно загрузить файл на 800 МиБ?", "model_calls": [], "history_time": 0.0007239609999487584}
